@@ -1,0 +1,467 @@
+{
+  "provenance": {
+    "script_sha256": "7763bb0eca3f02deaae21a61750efa01314f17492058fff2dd6a67762768acae",
+    "index_sha256": "3d68847b2c7b7884b2a274d244d3ce2c41c57829bfd610da30ddf99d7a5e84c2",
+    "go_sha256": "923645000afcb1df0e72e252b64950b1c2bcc98c9393fec8c1dd1a0f7c9d4d77",
+    "complex_exclusions_sha256": "320803f8ecadaf569845a257c2dace49bc84d9452ad154332c1f12e2471c406f",
+    "raw_reference_keys": 7747,
+    "complex_reference_keys": 2051,
+    "mapping_sha256": "f3c5916f6f1459b54835339686c3dfc02fd419ea87d9e0a2b410a0c217b11925",
+    "pairs": [
+      {
+        "taxon": "10116",
+        "stage1": "7e1a33b3afc935fb1da0eae5b72b26b17667143911d552b99e23cdc9d9a28639",
+        "stage2": "afc03d614d16d1e186a27aeb306bad891a10a0190ac12d5c5487f1b3d1a300d6"
+      },
+      {
+        "taxon": "1073375",
+        "stage1": "c894ac095d2df0a547c50b8c0b8a217389916e89010f0f1847e71f517b079381",
+        "stage2": "e9794a35715e5efe23633b67c93086cc501422b7d3a6af5fe652147797a1e81d"
+      },
+      {
+        "taxon": "272844",
+        "stage1": "3ec31bcc2faf92ffd1bf39a0a4c9165926145a35a091906a9e353156f71ab5e6",
+        "stage2": "0619ca022c3653dee7439f3805fba57e42177d69deeae96e8709cee15dbafff9"
+      },
+      {
+        "taxon": "3572",
+        "stage1": "b99bf6e7070fd53cb69b63d34f7a593959b34af13fa68f86dbe48686f9f58483",
+        "stage2": "0a81cca3a842bbe26c95638be64a6acfd2dab044604eed1c175a0ab8bae0899d"
+      },
+      {
+        "taxon": "4072",
+        "stage1": "909033cdd6df0fbad42cfa7b73a2769f2a17edf581f6832e031d87852f179077",
+        "stage2": "486e266fd72db0ce86abbdbfec0140887fae4130fbb42ccde1294417cd4539f2"
+      },
+      {
+        "taxon": "243274",
+        "stage1": "e19ac3b11daf3903cdbd260224468af0d18e49da935148c1806aa9f7d5a746e8",
+        "stage2": "7025767ab4f9dc4af10d711c5b7c2f83e5ba96c510d94d11b6bb05cc36f676dd"
+      },
+      {
+        "taxon": "3218",
+        "stage1": "a1a10f13d80007f6c664d21dd6c2750e41a700b3d0e26b58f905e0a54bbf4c98",
+        "stage2": "65128dd3366df87ab390c7941ac2dae9f30548d226e4703f1f7c10d51645cc76"
+      },
+      {
+        "taxon": "4081",
+        "stage1": "47b8381c7b28b823667fa655d6dd3399ba7cf6c3a0a375139e47ef19f701223f",
+        "stage2": "6f7961c949fd79ea963eb1dde10ebf5f0e698f523b76686e4a94b3af6d906f2f"
+      },
+      {
+        "taxon": "7070",
+        "stage1": "c750bbaf5b0230ce7063131b824c2c053ddd32262ec5296348873f5c15188cbb",
+        "stage2": "eaabf581e37f87dc6098bdca59bf00a3edb9e37dabf9ed0ad456da66fc863bf3"
+      },
+      {
+        "taxon": "7757",
+        "stage1": "2065f23178cf3f4b0d4994e37da7d625d54b21d32f382d0c563cbc6eca7d6a25",
+        "stage2": "2e27fa52f4e1a36b3f283050b7e7561ef306bdf97d2d315226fa997ea6c77180"
+      },
+      {
+        "taxon": "85962",
+        "stage1": "a49df314e6fbb50ef63e35187f8d9ce61ed9fd18fbb086a339c689d0f3cb24e8",
+        "stage2": "1006f69a53dd587d190a18abc40816c157904413e654435d5a6f22910765a27c"
+      },
+      {
+        "taxon": "1220924",
+        "stage1": "1d47a4d1119e45cc05d6a5d433b9f6ed89421290923e3661f91f26f442b20131",
+        "stage2": "737da5e96dd672d57865102fb4106d574c2724310623b678e67591c2d0d6b5bf"
+      },
+      {
+        "taxon": "208964",
+        "stage1": "97e522991123c9a934580352df90f7c39128e4bdedec04ac888f03afad07db93",
+        "stage2": "7da981217513c6ef6fe2acbd6ea6613a83e6d114530ebd4d186ef5b025c20975"
+      },
+      {
+        "taxon": "221103",
+        "stage1": "840d2fdaeea441417648a7b4a30fa42bb41a9fdcf1945b55be7e60642f455f5e",
+        "stage2": "0dbc83b4ab5b1ea50d07510ad1e8bf0fa97a66f077379830fb68600a2a30fb1d"
+      },
+      {
+        "taxon": "237561",
+        "stage1": "3f2e1cd002887262942a00c4fd8ccdf52869cd6673da9ebd060d09d6c9f7cdd0",
+        "stage2": "47c60b833b13356c8127c461a91f305707a9b1c622df0eba60a2faf779743c05"
+      },
+      {
+        "taxon": "3197",
+        "stage1": "420856b93a8db25422574ccad3547af333eba78f693f5461c361efa08c39e426",
+        "stage2": "b109b4c602db80c17238a030a357aead95d3cf039d2f2a66f289227e63b106d9"
+      },
+      {
+        "taxon": "3880",
+        "stage1": "f3ac324bbd5706ecb81d2f176367befb76c61a5b0db8960958c42de0871c4e9f",
+        "stage2": "30782d908f39ca46ba99c97e247f5189919eb51d063c2e9e278914780a0078c9"
+      },
+      {
+        "taxon": "70601",
+        "stage1": "fdcdf9997e3afbbdc4c23500c96b439abfa29133aa3fee70d33c2dd9f90a8afa",
+        "stage2": "67895538e1045d98c119e28016c073179a3e5dc92df68aad188150b229f79729"
+      },
+      {
+        "taxon": "759272",
+        "stage1": "47e5ad4440cfd64e3f67b3b209bc809eb06876e021e8c4412aeb9a7f9dc690b2",
+        "stage2": "42c6e1bfbbecfceda428cc43b350d9ed727c0f3030718c9077699e9a46253710"
+      },
+      {
+        "taxon": "7868",
+        "stage1": "bb429714b663ead88f79226b7a94f6a792fbaa3f283863ecc58a1e65f3184b86",
+        "stage2": "12a6079f3ebd476cbf267defde8637e5d726c9328277cbe1c6fe06e14ffc0bc6"
+      },
+      {
+        "taxon": "9940",
+        "stage1": "f08ea93b7e96bd14b3e55443d1da08797f77326b0bfe6102ccae8846b902815c",
+        "stage2": "fe5f24353b9260e09aaa9d46f261df9e61c7f4227d0f940d0b2ce825a2b5056e"
+      },
+      {
+        "taxon": "227321",
+        "stage1": "c0e7ce7822aa3c30c9774534297ee25df53b36306902905936440acb07862f66",
+        "stage2": "0064210694b91484f18cdbef0c69d211bfbe52dbe7e1c2eef3998a2c08293555"
+      },
+      {
+        "taxon": "39947",
+        "stage1": "158ea1d5ce0103c803132ba3ccef14bfc643f7a2f0f7bd6460df380ae135cf4e",
+        "stage2": "01a36c79bd920fb76c4b521e04d34fde4f69ebeadebe18080f8367bfb672ff71"
+      },
+      {
+        "taxon": "510516",
+        "stage1": "8dbf3ceaea1b67f7ae25ae35cf0f91a0b7de14c0c5b5d2e27f95fbc0ee8bbf05",
+        "stage2": "9c7adce13af26e12f6a8ef773dee2d44ab428352c72d0063ab84d9b5a930d5b8"
+      },
+      {
+        "taxon": "5270",
+        "stage1": "50b138911ad8b7d26037eb43265dff0381aab249f2d9f997735411ec5b965178",
+        "stage2": "ec1d556cda9260f1a9f873470d9e99d21e1d13a4ba967f82a0332b440106c917"
+      },
+      {
+        "taxon": "655827",
+        "stage1": "17a69a86ad70632dfcbec66b9c403c6c5eb6f90ca86238c1afdcfa75222b8d11",
+        "stage2": "5fc11d67b730587be27040788c10469734e5606702b263ec27acdc47a3f787f8"
+      },
+      {
+        "taxon": "69014",
+        "stage1": "0a818b7d98741965d04dd812acdde2ddb698c8817fc01b2cf413871772c61e9a",
+        "stage2": "8f573ff4c435e9d80f53558575e4b5b65ff95d911cdedfb2c85626f8b90be853"
+      },
+      {
+        "taxon": "7227",
+        "stage1": "da5cda09dceacc10e2ca0140c27992d4492db5e5423a15b567a59e42f657ee99",
+        "stage2": "7b6cf2cbed6878de643de8111baa208a9fbe957de31b9d96d94a4bac25e35af2"
+      },
+      {
+        "taxon": "187420",
+        "stage1": "d3d050f951aaea673acb86be6798e59d043ff4e474bb9429226899ed2ac51ae1",
+        "stage2": "a86dac68ba839695532fd2dae9ea67e34235508ef15a5f6a977b1ae54044d573"
+      },
+      {
+        "taxon": "229533",
+        "stage1": "494281bb3622becce470282728b92fdbeafafb76ec98c15f5f653469f2895afb",
+        "stage2": "1ffeaf7b3dd2353db9109e48e326c1a53d445f5bbdad3d79a965a8201df299b1"
+      },
+      {
+        "taxon": "267377",
+        "stage1": "c9ae3e152c4a5300a765f024c18963203fa2935d3d87b26cd1f786252ce9eb88",
+        "stage2": "4cfeddda0ea5b3dc941ce8ed5ac0312bdf8a58f901c2c68ec69aaaceffe4cfa2"
+      },
+      {
+        "taxon": "331117",
+        "stage1": "2553b4add3f3b08bcc3ec3079bb26e52cc5820910da1d9d7ddf9dac228eb4b92",
+        "stage2": "d4e96cfe2350a081f71a1f0beae5fdfef7a208ad737a63ea3765c18459f71d93"
+      },
+      {
+        "taxon": "336722",
+        "stage1": "166b25e972395b2fb98edacb79981f6cdf45b45ed277d9983324866850f5c6fc",
+        "stage2": "296a215434674b13a2d693dea96d1ffec858807a7b2c8d9b494ba67c58205583"
+      },
+      {
+        "taxon": "3871",
+        "stage1": "14028ddcd514fc9fb303d5970d3e922065402309ff6be664d17d2ba09406d243",
+        "stage2": "a87dd28a9be2882cef3e0d005f3db77b3bfde07dd2ea1f6533edbefd719755f7"
+      },
+      {
+        "taxon": "6239",
+        "stage1": "c62ca8a05a959952b94b9c4d26f0fdbd93387a2c88311853acd52a684224ea88",
+        "stage2": "e4efd0224530818676ea9efc2a70c1a58cd38d72bc9cfbebb59bcf139ab11bb2"
+      },
+      {
+        "taxon": "7176",
+        "stage1": "d333ad2eff4cd012832bef5ee96b7ace4becc4b7d82276160d16b429802dbb1e",
+        "stage2": "1b7f32ec71b4630bc1d229b4e91ad16fac2d895371fa71ecb93d35892d8eebed"
+      },
+      {
+        "taxon": "8090",
+        "stage1": "d847d73c09b46673adb53fbd5137d3383752b2518c82a44857bf9cb00762e863",
+        "stage2": "d49693bd25b0d6fb802fcb4c684de33a0401a4182034d2c90097d34bbf8b5190"
+      },
+      {
+        "taxon": "8355",
+        "stage1": "3353b488e12000ed0f6e5d694ec0a162e444a0f81ba763904058e6a3411b5c5d",
+        "stage2": "33a2dfedd2a2271fb4e2fc099eaa7013e5080aa7aa078a064d24224aed640436"
+      },
+      {
+        "taxon": "88036",
+        "stage1": "395f1b5a94f1a24233594198c9c30efaa4ee8d7789245c78f5babbdf393cfc9f",
+        "stage2": "09fff3092029663e46f5e49bcb8319bdb5c73f47cddae061f9c39bcd3f2f5e0f"
+      },
+      {
+        "taxon": "330879",
+        "stage1": "70d4837acb71038dab7cffed5b39738fa8a4a20acd3008b76683c9916512cc94",
+        "stage2": "781edb48560ced13052037a12510832ca3944c574d3f6933682b60d84b076a0e"
+      },
+      {
+        "taxon": "367110",
+        "stage1": "74ba39fda44bedf81ee0f84b8a928c26150d90e959d269987974c6d963d11b51",
+        "stage2": "c01c03f3bc17bcdddff28bd97af90a66b9f498e3d2f8596dd20b5c5d2b4c00c2"
+      },
+      {
+        "taxon": "3750",
+        "stage1": "0abe8286e207ed52eaad3a5972e434cba3a38ab9d87f1cfef32a9ffb6c376c61",
+        "stage2": "1b26c98a543bcf2ccb53039ddb32229f06aeea5a34693f94ef0a3d0743eef77d"
+      },
+      {
+        "taxon": "3847",
+        "stage1": "4519f8d7ff75df1ffa6e2b655ffa8f004bd371d641e2075cc2bd7d1739123c54",
+        "stage2": "a6473032138c7f922b998a224e97a8b3ad7bb96569bbdf57185b3dcf651f3241"
+      },
+      {
+        "taxon": "3983",
+        "stage1": "93e559e9b4f179dc2654f5665c6de1a23fe24c70d0ae679ac642d4fc2f3ca98f",
+        "stage2": "fa91902e4727f67f70093cc0f5839385391c072bb187b183047a8b3f46d6cf7b"
+      },
+      {
+        "taxon": "742740",
+        "stage1": "9a2a40bdafda8f43cabd3cb976c3c9cd46f924c4a74b989b5a8feebb7e802bab",
+        "stage2": "16c2e6618378e987d617e63d177c1707715a76c2069f3a5d7f081db88dc74fba"
+      },
+      {
+        "taxon": "7955",
+        "stage1": "df2c1aa86affe24cf06cb8048db1815d0845f9965db0b97e91c603bcc09cc697",
+        "stage2": "0ec632285c7f0fcf38f1dd03fd0e2e8775e546d95a9e05557d948a88aa61f0cc"
+      },
+      {
+        "taxon": "83332",
+        "stage1": "e3617dc7d7149cc2e691822eee08b1505a775f71e1ee4903dafa73ca99a7e0d2",
+        "stage2": "9ee7a9214881d7ac7224d4ff6b842049224bd967cbfa5ca0693f0308d93a7d64"
+      },
+      {
+        "taxon": "8364",
+        "stage1": "6be538465ebcd6989c5386ffcf3ca95484a197d2ed28626e4584f352674da065",
+        "stage2": "6e85f0b66098de8bbe9aa47841b92afd9e869b98327e32dfe4c6ec7817cbb5c9"
+      },
+      {
+        "taxon": "9031",
+        "stage1": "243ed0986e4857e0fb8d5ab440dcb2285f8312ce385dc465c6da0b4c5a05f458",
+        "stage2": "0441c37e2e8d2b9acccbe47c09b6c4414798820b8a643df463a28cf7399a2ebd"
+      },
+      {
+        "taxon": "9913",
+        "stage1": "09e893bc28ede78d2888e0c20bc4537c40e6bd467467e2dd61161dfe8c61664e",
+        "stage2": "beb3c0e41375901312e00f51836c3ac6ebc08033d369bc7b6f1f923592899c3f"
+      }
+    ]
+  },
+  "label": "deepgo-se score_hard",
+  "n_organism_pairs": 50,
+  "threshold": 0.3,
+  "interpretation": "Absence from a curated membership list is not proof of non-membership.",
+  "unmapped_promotions_with_reference": 0,
+  "unmapped_demotions_with_reference": 0,
+  "promotions": {
+    "total": 1196,
+    "with_curated_reference": 21,
+    "coverage_pct": 1.76,
+    "precision_pct_on_covered": 52.38,
+    "true_subunit_promotions": 11
+  },
+  "demotions": {
+    "total": 1373,
+    "with_curated_reference": 21,
+    "coverage_pct": 1.53,
+    "unlisted_demotion_pct_on_covered": 9.52,
+    "curated_subunit_demotions": 19
+  },
+  "promotion_examples": [
+    [
+      "7227",
+      "GO:0000159",
+      "P36872",
+      "subunit"
+    ],
+    [
+      "7227",
+      "GO:0070765",
+      "O02194",
+      "subunit"
+    ],
+    [
+      "7227",
+      "GO:0030893",
+      "Q9VCD8",
+      "subunit"
+    ],
+    [
+      "7227",
+      "GO:0031391",
+      "Q9VKW3",
+      "subunit"
+    ],
+    [
+      "7227",
+      "GO:0045254",
+      "Q9VVL7",
+      "subunit"
+    ],
+    [
+      "7227",
+      "GO:0048188",
+      "Q9VPH8",
+      "subunit"
+    ],
+    [
+      "7227",
+      "GO:0030014",
+      "Q94547",
+      "subunit"
+    ],
+    [
+      "7227",
+      "GO:0000812",
+      "Q9VH07",
+      "subunit"
+    ],
+    [
+      "7227",
+      "GO:0032044",
+      "Q9V460",
+      "subunit"
+    ],
+    [
+      "7227",
+      "GO:0089701",
+      "Q24562",
+      "subunit"
+    ],
+    [
+      "8355",
+      "GO:0070652",
+      "Q6DCY9",
+      "subunit"
+    ]
+  ],
+  "harmful_demotion_examples": [
+    [
+      "10116",
+      "GO:0045273",
+      "Q920L2",
+      "curated_subunit_removed"
+    ],
+    [
+      "7227",
+      "GO:0016593",
+      "Q94546",
+      "curated_subunit_removed"
+    ],
+    [
+      "7227",
+      "GO:0033186",
+      "Q24572",
+      "curated_subunit_removed"
+    ],
+    [
+      "7227",
+      "GO:0005849",
+      "Q9V3D6",
+      "curated_subunit_removed"
+    ],
+    [
+      "7227",
+      "GO:0005760",
+      "Q27607",
+      "curated_subunit_removed"
+    ],
+    [
+      "7227",
+      "GO:0005664",
+      "Q24169",
+      "curated_subunit_removed"
+    ],
+    [
+      "7227",
+      "GO:0035102",
+      "P35820",
+      "curated_subunit_removed"
+    ],
+    [
+      "7227",
+      "GO:0070578",
+      "Q32KD4",
+      "curated_subunit_removed"
+    ],
+    [
+      "7227",
+      "GO:0072546",
+      "Q9VNQ3",
+      "curated_subunit_removed"
+    ],
+    [
+      "7227",
+      "GO:0000172",
+      "Q9VVE0",
+      "curated_subunit_removed"
+    ],
+    [
+      "7227",
+      "GO:0033565",
+      "Q9XTL2",
+      "curated_subunit_removed"
+    ],
+    [
+      "7227",
+      "GO:0030870",
+      "Q9W252",
+      "curated_subunit_removed"
+    ],
+    [
+      "7227",
+      "GO:0045273",
+      "Q94523",
+      "curated_subunit_removed"
+    ],
+    [
+      "7227",
+      "GO:0031931",
+      "Q9VK45",
+      "curated_subunit_removed"
+    ],
+    [
+      "6239",
+      "GO:0016342",
+      "O44326",
+      "curated_subunit_removed"
+    ],
+    [
+      "6239",
+      "GO:0005955",
+      "Q0G819",
+      "curated_subunit_removed"
+    ],
+    [
+      "6239",
+      "GO:0043527",
+      "Q23126",
+      "curated_subunit_removed"
+    ],
+    [
+      "6239",
+      "GO:0031372",
+      "O45495",
+      "curated_subunit_removed"
+    ],
+    [
+      "6239",
+      "GO:0030897",
+      "Q1ZXS5",
+      "curated_subunit_removed"
+    ]
+  ]
+}

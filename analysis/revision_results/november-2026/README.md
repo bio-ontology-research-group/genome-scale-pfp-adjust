@@ -37,7 +37,7 @@ directories used.
 | `rerun-notaxon/` | Repair without the organism taxon in two steps: lineage inference with the selected lineage objective, then repair with the inferred taxa fixed (`scripts/`, `summaries/`, `tables/`) |
 | `rerun-gated/` | Evidence-gated Stage 2, the default complex-coherence mode of the revised manuscript. `code/revision_audit_run_gated.py` is `analysis/revision_audit_run.py` with the option `--stage2-gated`; `membership/` compares all three modes with curated complex membership |
 | `investigate-lineage/` | Comparison of lineage objectives and the selection rule |
-| `investigate-complex/` | Stage 2 repair variants and their comparison with Complex Portal and UniProt annotations |
+| `investigate-complex/` | Stage 2 repair variants and their comparison with Complex Portal and UniProt annotations. `variants_score.py`, `score_only.sbatch` and `score_only_eval.sbatch` run the gate with a single predictor (candidates with a DeepGO-SE score of at least 0.15; December 2026); results in `results/eval_variants_score015.json` and `results/membership/variants_score015_*` |
 | `investigate-aupr/` | Check of the AUPR computation of the original submission against the corrected evaluator |
 | `contig_lineage.py`, `plot_contigs.py`, `results/contigs*/` | Lineage inference on contigs |
 | `stage2_ablation.py`, `results/ablation/` | Stage 2 preprocessing ablation |
